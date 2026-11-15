@@ -43,7 +43,7 @@ Using Grok? In Grok Build run `grok mcp add --transport http moreabout https://m
 | `list_connected_socials` | Which social accounts are connected and what they accept |
 | `upload_media` | Stage a photo or video from a public URL or a one-time upload link |
 | `list_social_queue` | Drafts, scheduled, published, failed and canceled posts |
-| `schedule_social_post` | Queue a post as a draft (default) or scheduled |
+| `schedule_social_post` | Queue a post as a draft (default) or scheduled, optionally naming the long YouTube video it was cut from |
 | `update_social_post` | Change caption, platforms, media or time, or approve a draft |
 | `cancel_social_post` | Delete a draft or cancel a scheduled post |
 | `publish_social_post_now` | Send a post out right away |

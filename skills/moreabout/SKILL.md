@@ -47,6 +47,8 @@ One account can run several pages, for example a creator page plus one per busin
    - Check progress with `action: "status"`.
 3. `schedule_social_post` with `media_ids` (exactly one), `platforms`, `caption`, and `scheduled_at`.
 
+If the clip was cut from a longer YouTube video, pass that video's link as `source_video_url`. A "Full video" line is added to the caption: the link on Facebook, X and Threads, and the video's title on Instagram and YouTube, where caption links are not clickable. Pass `full_video_line: false` to leave it out. YouTube only lets the creator set a Short's **Related video** in YouTube Studio, so once the Short is published the post carries `youtube_related_video.studio_url`: give the creator that link and tell them to pick the full video under Related video.
+
 **Default to `mode: "draft"`.** A draft waits in the creator's dashboard for them to approve with one tap. Use `mode: "scheduled"` only when the user has clearly asked for the post to go out automatically at that time.
 
 Times are ISO-8601. Without an offset (`2026-11-07T09:00:00`) they are read in the creator's timezone from `get_my_profile`; pass `timezone` to use another, or end with `Z` for UTC. Times must be in the future and within a year.
